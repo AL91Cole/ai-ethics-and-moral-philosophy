@@ -73,6 +73,8 @@ Candidate measures include:
 
 Metrics can themselves hide values. Qualitative evidence, lived experience, and unresolved dissent must remain visible.
 
+A [classroom case](../case-studies/after-the-block.md) proposes measuring the time until a person can continue their work separately from the time to restore an account. How should we find missed opportunities when the people affected never appeal?
+
 ## 15. What should remain human?
 
 Even a well-governed system may be inappropriate for decisions involving punishment, care, freedom, identity, grief, education, or democratic participation. Future work should identify contexts where AI may advise, contexts where it may assist under supervision, and contexts where it should not decide at all.

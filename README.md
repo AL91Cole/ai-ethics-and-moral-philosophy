@@ -1,8 +1,20 @@
 # AI Ethics and Moral Philosophy
 
-A research and design repository exploring artificial intelligence, moral philosophy, human power, social justice, privacy, accessibility, and accountable AI governance.
+![Beside a locked laptop, a student wearing a headset traces a path on paper as an educator listens.](assets/after-the-block.jpg)
 
-This project combines academic reflection with an original, evolving ethical position: AI should learn **with** humanity rather than merely obey the most powerful institution controlling it, but that learning must remain bounded by a protected ethical core.
+**A security system stops a risky session. A student still has 18 minutes left on an assignment. Who makes sure those minutes still belong to the student?**
+
+This project asks who has power over an AI system, who lives with its decisions and who can repair harm. It starts with human dignity and follows a decision all the way into a classroom, a workplace or a security review.
+
+## Start with a question
+
+- **What should we agree to across borders?** Read the [Global Ethics and Moral Agreement for AI Use and Development](AGREEMENT.md), a 13-article discussion draft.
+- **Can a correct decision still be unfair?** [Try the five-minute classroom case](case-studies/after-the-block.md) and compare three responses.
+- **What makes a choice real?** Explore [the capability approach](frameworks/capability-approach.md) alongside [Unified Love](frameworks/unified-love-ai-ethics.md).
+- **What changed the argument?** Follow [15 weeks of AI cybersecurity research](readings/weekly-ethics-2026.md) from permission and oversight to the limits of evidence.
+- **How could the draft be wrong?** Use [the review worksheet](docs/agreement-review.md) to test a housing decision or a Guardian design.
+
+This project combines academic reflection with an original, evolving ethical position. AI should learn **with** humanity, within a protected ethical core that limits what even the most powerful institutions can ask it to do.
 
 > **Project status:** Living research repository. The personal frameworks in this project are proposals for examination and revision, not claims of universal philosophical consensus, legal advice, or proof that a system is ethical merely because it adopts this language.
 
@@ -79,6 +91,7 @@ This project uses established traditions as lenses rather than treating any one 
 - [`frameworks/utilitarianism.md`](frameworks/utilitarianism.md)
 - [`frameworks/deontology.md`](frameworks/deontology.md)
 - [`frameworks/virtue-ethics.md`](frameworks/virtue-ethics.md)
+- [The capability approach](frameworks/capability-approach.md)
 - [`frameworks/care-ethics.md`](frameworks/care-ethics.md)
 - [`frameworks/rights-and-justice.md`](frameworks/rights-and-justice.md)
 - [`frameworks/bounded-moral-learning.md`](frameworks/bounded-moral-learning.md)
@@ -86,6 +99,7 @@ This project uses established traditions as lenses rather than treating any one 
 
 ## Repository Structure
 
+- `AGREEMENT.md` — a voluntary discussion draft and questions for consultation
 - `docs/` — the central thesis, personal position, concepts, governance, privacy, standards, and limitations
 - `frameworks/` — philosophical lenses and original ethical models
 - `case-studies/` — application of ethical principles to real or proposed systems
@@ -127,6 +141,10 @@ Run `node --test scripts/repository-privacy.test.mjs` and `node scripts/reposito
 ## License Status
 
 No content license has been selected yet. Until one is added, normal copyright applies. A future license should be chosen deliberately because written research, diagrams, datasets, and software may require different terms.
+
+## Illustration
+
+The cover is an AI-generated illustration of the fictional classroom case.
 
 ## Author
 
