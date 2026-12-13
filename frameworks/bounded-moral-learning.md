@@ -48,6 +48,27 @@ The adaptive layer may learn information such as:
 
 Learning must be consensual where personal data is involved, limited to the stated purpose, correctable by the affected person, and deletable when retention is no longer justified.
 
+## How AI can grow
+
+The ability to solve a problem can grow while the purpose and ethical limits stay in place. Here, **practical understanding** means recognizing which facts matter, applying a lesson to a new case and changing course when the facts change. These are behaviors we can test without assuming the system has a human conscience.
+
+### A school scheduling example
+
+Imagine a school has one evening to rebuild its timetable after a building closes. An AI planner can compare millions of possibilities in the time available. It may work out a new method and produce a complete timetable without asking a person to approve each calculation.
+
+The first timetable has no overlapping classes. A student points out that the five minutes between two classes are useless when the accessible route takes twelve. The planner needs to learn what makes a transfer possible. Simply adding twelve minutes everywhere would miss the lesson.
+
+| Try a new case | What would show growth? |
+| --- | --- |
+| A different pair of rooms has a verified eight-minute accessible route. | The planner rejects a five-minute transfer and finds a workable one. |
+| Two classes meet in the same room. | It recognizes that the travel requirement no longer applies. |
+| The accessible route has changed and its travel time is unknown. | It flags the uncertainty, asks for current route information and continues with unaffected rooms. |
+| A faster schedule drops a required support. | It preserves the support and reports any conflict it cannot resolve. |
+
+The school can check the finished timetable against room availability, travel times and required supports without searching millions of alternatives itself. Students can identify a barrier those checks missed. The school remains responsible for fixing it.
+
+This fictional exercise tests a proposal in [Articles 1 and 8 of the agreement](../AGREEMENT.md). A better schedule gives the planner no authority to cancel a support or collect a student's diagnosis.
+
 ## Decision Outcomes
 
 | Outcome | Meaning | Example response |

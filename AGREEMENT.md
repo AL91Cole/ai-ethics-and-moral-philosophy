@@ -1,6 +1,6 @@
 # Global Ethics and Moral Agreement for AI Use and Development
 
-**Discussion draft 0.1 · December 11, 2026 · Open for criticism**
+**Discussion draft 0.1 · December 11, 2026 · Revised December 13, 2026 · Open for criticism**
 
 This is a proposed voluntary agreement. No country, community, institution or individual is represented as having signed it. The review bodies described below do not yet exist. The draft creates no legal authority or certification.
 
@@ -40,6 +40,10 @@ In this draft **must**, **must not** and direct instructions set conditions for 
 ## Power and its limits
 
 ### Article 1 · A human owner for every consequential use
+
+**AI should be able to accomplish tasks beyond human ability.** Within an agreed purpose and tested limits, it may discover new methods, learn from feedback and complete work independently. People can remain responsible for an outcome even when no person could perform every step.
+
+As AI grows more capable, it should get better at recognizing what a situation calls for, when a past lesson applies and when to ask for help. Greater skill alone gives it no new permission to change its goals, use more data or weaken protections.
 
 Before deployment, the organization must name a responsible role with the authority, time and resources to stop the use and fund repairs. It must state the purpose, who benefits, who bears foreseeable costs, what a simpler alternative would do and when the use will end.
 
@@ -108,6 +112,8 @@ Every hold needs a named reviewer, a review time before the affected deadline an
 The service owner must offer an independent route to help under Article 5. Access to that help cannot depend on the blocked session working.
 
 ### Article 8 · Evidence before trust
+
+When a task exceeds human ability, define how to check the result without repeating the entire task by hand. Test whether the system can apply a correction in a new situation and recognize when the same correction would be wrong. If a consequential result cannot be checked reliably, treat it as a proposal until stronger evidence is available. See [a school scheduling example](frameworks/bounded-moral-learning.md#how-ai-can-grow).
 
 Before high-impact use, an independent reviewer and people affected by the proposed use must be able to challenge its purpose, safeguards, failure cases and alternatives. Pay participants for their expertise. Record what changed because of their input and reasons for rejecting objections.
 

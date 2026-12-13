@@ -14,7 +14,7 @@ This project asks who has power over an AI system, who lives with its decisions 
 - **What changed the argument?** Follow [15 weeks of AI cybersecurity research](readings/weekly-ethics-2026.md) from permission and oversight to the limits of evidence.
 - **How could the draft be wrong?** Use [the review worksheet](docs/agreement-review.md) to test a housing decision or a Guardian design.
 
-This project combines academic reflection with an original, evolving ethical position. AI should learn **with** humanity, within a protected ethical core that limits what even the most powerful institutions can ask it to do.
+AI should learn **with** humanity and accomplish things beyond human ability. As it grows, it should get better at deciding when to act, when to adapt and when to ask for help. Its ethical limits still apply. [See how that could work in a school timetable](frameworks/bounded-moral-learning.md#how-ai-can-grow).
 
 > **Project status:** Living research repository. The personal frameworks in this project are proposals for examination and revision, not claims of universal philosophical consensus, legal advice, or proof that a system is ethical merely because it adopts this language.
 
