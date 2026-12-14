@@ -143,6 +143,10 @@ Accountability does not end when an organization identifies who made a mistake. 
 
 Forgiveness and accountability can coexist. A person responsible for harm retains human dignity, while the institution still owes truth, consequences, and repair to those affected.
 
+### What if the safeguard worked?
+
+A justified pause may still cost someone an exam, an appointment or a place in a queue. The [draft agreement](../AGREEMENT.md#what-people-can-expect) proposes that the service owner protect the underlying opportunity while a separate reviewer checks the risk. The [review worksheet](agreement-review.md) tests this duty using a fictional housing request.
+
 ## Evidence Against Ethics-Washing
 
 An organization should not call a system ethical based only on principles or a committee. Evidence should include:
